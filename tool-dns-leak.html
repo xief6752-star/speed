@@ -1,46 +1,45 @@
 <!DOCTYPE html>
+
 <html lang="zh-CN">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>DNS泄露检测 & WebRTC泄露检测 — 机场代理安全检测工具 · SpeedRank</title>
-  <meta name="description" content="2026年在线DNS泄露检测工具：一键检测代理连接是否存在DNS泄露风险验证真实DNS服务器地址确保隐私安全。支持IPv4/IPv6双栈检测实时显示DNS查询路径，帮你判断机场节点是否泄露真实位置信息保护上网隐私，避免ISP监控与流量分析风险验证DNS配置正确性，DNS泄露检测隐私保护工具在线检测。" />
-  <meta name="keywords" content="IP检测,DNS泄漏,流媒体解锁,机场测速,节点测试,代理检测,科学上网工具" />
-  <meta name="robots" content="index, follow" />
-  <!-- 地理位置优化 -->
-  <meta name="geo.region" content="CN" />
-  <meta name="geo.placename" content="China" />
-  <meta name="language" content="zh-CN" />
-  <link rel="alternate" hreflang="zh-CN" href="https://jichangspeed.com/" />
-  <link rel="alternate" hreflang="zh-Hans" href="https://jichangspeed.com/" />
-
-  <meta property="og:type" content="website" />
-  <meta property="og:title" content="DNS泄露 & WebRTC泄露检测 · SpeedRank工具箱" />
-  <meta property="og:description" content="检测机场/代理是否存在DNS泄露或WebRTC IP泄露，保护上网隐私安全。" />
-  <meta property="og:url" content="https://jichangspeed.com/tool-dns-leak.html" />
-  <meta property="og:image" content="https://jichangspeed.com/img_network.jpg" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="DNS泄露 & WebRTC泄露检测 · SpeedRank" />
-  <meta name="twitter:description" content="检测机场/代理是否存在DNS泄露或WebRTC IP泄露。" />
-  <link rel="canonical" href="https://jichangspeed.com/tool-dns-leak.html" />
-  <!-- 性能优化 -->
-  <link rel="dns-prefetch" href="//jichangspeed.com">
-  <link rel="preconnect" href="https://jichangspeed.com">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-  <!-- 移动端优化 -->
-  <meta name="mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <meta name="apple-mobile-web-app-title" content="SpeedRank">
-  <meta name="theme-color" content="#0f172a">
-
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css" />
-  <style>
+<meta content="telephone=no" name="format-detection"/>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>DNS泄露检测 &amp; WebRTC泄露检测 — 机场代理安全检测工具 · SpeedRank</title>
+<meta content="2026年在线DNS泄露检测工具：一键检测代理连接是否存在DNS泄露风险验证真实DNS服务器地址确保隐私安全。支持IPv4/IPv6双栈检测实时显示DNS查询路径，帮你判断机场节点是否泄露真实位置信息保护上网隐私，避免ISP监控与流量分析风险验证DNS配置正确性，DNS泄露检测隐私保护工具在线检测。" name="description"/>
+<meta content="IP检测,DNS泄漏,流媒体解锁,机场测速,节点测试,代理检测,科学上网工具" name="keywords"/>
+<meta content="index, follow" name="robots"/>
+<!-- 地理位置优化 -->
+<meta content="CN" name="geo.region"/>
+<meta content="China" name="geo.placename"/>
+<meta content="zh-CN" name="language"/>
+<link href="https://jichangspeed.com/" hreflang="zh-CN" rel="alternate"/>
+<link href="https://jichangspeed.com/" hreflang="zh-Hans" rel="alternate"/>
+<meta content="website" property="og:type"/>
+<meta content="DNS泄露 &amp; WebRTC泄露检测 · SpeedRank工具箱" property="og:title"/>
+<meta content="检测机场/代理是否存在DNS泄露或WebRTC IP泄露，保护上网隐私安全。" property="og:description"/>
+<meta content="https://jichangspeed.com/tool-dns-leak.html" property="og:url"/>
+<meta content="https://jichangspeed.com/img_network.jpg" property="og:image"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="DNS泄露 &amp; WebRTC泄露检测 · SpeedRank" name="twitter:title"/>
+<meta content="检测机场/代理是否存在DNS泄露或WebRTC IP泄露。" name="twitter:description"/>
+<link href="https://jichangspeed.com/tool-dns-leak.html" rel="canonical"/>
+<!-- 性能优化 -->
+<link href="//jichangspeed.com" rel="dns-prefetch"/>
+<link href="https://jichangspeed.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<!-- 移动端优化 -->
+<meta content="yes" name="mobile-web-app-capable"/>
+<meta content="yes" name="apple-mobile-web-app-capable"/>
+<meta content="black-translucent" name="apple-mobile-web-app-status-bar-style"/>
+<meta content="SpeedRank" name="apple-mobile-web-app-title"/>
+<meta content="#0f172a" name="theme-color"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+<style>
     .tool-page { max-width: 860px; margin: 0 auto; padding: 28px 28px 80px; position: relative; z-index: 1; }
     .tool-breadcrumb { display:flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:var(--text-muted);margin-bottom:24px; }
     .tool-breadcrumb a { color:var(--accent-blue);text-decoration:none; }
@@ -121,172 +120,195 @@
       .check-card { padding:20px 18px; }
     }
   </style>
-</head>
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "为什么要检测 IP 地址？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "检测 IP 地址可以确认你的真实位置是否被隐藏，以及代理节点是否生效。通过 IP 检测可以验证机场节点的真实性。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "什么是 DNS 泄漏？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "DNS 泄漏指使用代理时，DNS 请求仍通过本地 ISP 解析，导致访问记录被监控。建议使用支持 DNS 防泄漏的客户端，或手动指定国外 DNS。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "如何测试流媒体解锁？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "使用流媒体解锁检测工具，测试 Netflix、Disney+、ChatGPT 等服务是否可用。部分机场提供专门的流媒体解锁节点。"
+      }
+    }
+  ]
+}
+  </script></head>
 <body>
-  <div class="scan-overlay"></div>
-  <header class="header">
-    <div class="header-inner">
-      <a href="index.html" class="logo" style="text-decoration:none;">
-        <div class="logo-icon">
-          <svg viewBox="0 0 36 36" fill="none">
-            <rect width="36" height="36" rx="10" fill="#eff6ff"/>
-            <rect width="36" height="36" rx="10" stroke="#bfdbfe" stroke-width="1"/>
-            <path d="M7 24L13 14L17 19L21 13L29 24" stroke="#2563eb" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-            <circle cx="27" cy="11" r="2.5" fill="#0ea5e9"/>
-            <circle cx="27" cy="11" r="4" fill="rgba(14,165,233,0.15)"/>
-          </svg>
-        </div>
-        <div class="logo-text">
-          <span class="logo-title">SpeedRank</span>
-          <span class="logo-sub">机场测速排名</span>
-        </div>
-        <div class="logo-dots"><div class="logo-dot"></div><div class="logo-dot"></div><div class="logo-dot"></div></div>
-      </a>
-      <nav class="main-nav">
-        <button class="nav-tab" onclick="location.href='index.html'">
-          <svg viewBox="0 0 16 16" fill="none"><path d="M2 12h3V7H2v5zm4.5 0h3V4h-3v8zm4.5 0h3V2h-3v10z" fill="currentColor"/></svg>测速排名
+<div class="scan-overlay"></div>
+<header class="header">
+<div class="header-inner">
+<a class="logo" href="index.html" style="text-decoration:none;">
+<div class="logo-icon">
+<svg fill="none" viewbox="0 0 36 36">
+<rect fill="#eff6ff" height="36" rx="10" width="36"></rect>
+<rect height="36" rx="10" stroke="#bfdbfe" stroke-width="1" width="36"></rect>
+<path d="M7 24L13 14L17 19L21 13L29 24" stroke="#2563eb" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2"></path>
+<circle cx="27" cy="11" fill="#0ea5e9" r="2.5"></circle>
+<circle cx="27" cy="11" fill="rgba(14,165,233,0.15)" r="4"></circle>
+</svg>
+</div>
+<div class="logo-text">
+<span class="logo-title">SpeedRank</span>
+<span class="logo-sub">机场测速排名</span>
+</div>
+<div class="logo-dots"><div class="logo-dot"></div><div class="logo-dot"></div><div class="logo-dot"></div></div>
+</a>
+<nav class="main-nav">
+<button class="nav-tab" onclick="location.href='index.html'">
+<svg fill="none" viewbox="0 0 16 16"><path d="M2 12h3V7H2v5zm4.5 0h3V4h-3v8zm4.5 0h3V2h-3v10z" fill="currentColor"></path></svg>测速排名
         </button>
-        <button class="nav-tab" onclick="location.href='compare.html'">
-          <svg viewBox="0 0 16 16" fill="none"><rect x="2" y="2" width="5" height="12" rx="1" fill="currentColor" opacity=".5"/><rect x="9" y="2" width="5" height="12" rx="1" fill="currentColor"/></svg>横向对比
+<button class="nav-tab" onclick="location.href='compare.html'">
+<svg fill="none" viewbox="0 0 16 16"><rect fill="currentColor" height="12" opacity=".5" rx="1" width="5" x="2" y="2"></rect><rect fill="currentColor" height="12" rx="1" width="5" x="9" y="2"></rect></svg>横向对比
         </button>
-        <button class="nav-tab" onclick="location.href='faq.html'">
-          <svg viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.4"/><path d="M6 6c0-1.1.9-2 2-2s2 .9 2 2-.9 2-2 2v1.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/><circle cx="8" cy="12" r=".6" fill="currentColor"/></svg>问题库
+<button class="nav-tab" onclick="location.href='faq.html'">
+<svg fill="none" viewbox="0 0 16 16"><circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.4"></circle><path d="M6 6c0-1.1.9-2 2-2s2 .9 2 2-.9 2-2 2v1.5" stroke="currentColor" stroke-linecap="round" stroke-width="1.4"></path><circle cx="8" cy="12" fill="currentColor" r=".6"></circle></svg>问题库
         </button>
-        <button class="nav-tab active">工具箱</button>
-      </nav>
-      <div class="header-actions">
-        <a href="index.html" class="btn-refresh" style="text-decoration:none;">← 返回榜单</a>
-      </div>
-    </div>
-  </header>
-
-  <main class="tool-page">
-    <div class="tool-breadcrumb">
-      <a href="index.html">首页</a><span>/</span>
-      <a href="toolbox.html">工具箱</a><span>/</span>
-      <span>DNS 泄露检测</span>
-    </div>
-
-    <div class="tool-header">
-      <h1>🔒 DNS 泄露 & WebRTC 泄露检测</h1>
-      <p>检测您的代理/机场是否存在 DNS 泄露或 WebRTC IP 泄露，防止真实身份在上网过程中被暴露。</p>
-    </div>
-
-    <div class="tools-nav">
-      <a href="tool-ip-check.html">🌐 IP 查询</a>
-      <a href="tool-dns-leak.html" class="active">🔒 DNS 泄露检测</a>
-      <a href="tool-stream-check.html">▶️ 流媒体解锁检测</a>
-    </div>
-
-    <!-- WebRTC Leak Test -->
-    <div class="check-card card-loading" id="webrtcCard">
-      <div class="check-title">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M12 2a10 10 0 1 0 0 20A10 10 0 0 0 12 2z" stroke="#2563eb" stroke-width="1.8"/><path d="M8 12s1.5-2 4-2 4 2 4 2" stroke="#2563eb" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="9" r="1.2" fill="#2563eb"/></svg>
+<button class="nav-tab active">工具箱</button>
+</nav>
+<div class="header-actions">
+<a class="btn-refresh" href="index.html" style="text-decoration:none;">← 返回榜单</a>
+</div>
+</div>
+</header>
+<main class="tool-page">
+<div class="tool-breadcrumb">
+<a href="index.html">首页</a><span>/</span>
+<a href="toolbox.html">工具箱</a><span>/</span>
+<span>DNS 泄露检测</span>
+</div>
+<div class="tool-header">
+<h1>🔒 DNS 泄露 &amp; WebRTC 泄露检测</h1>
+<p>检测您的代理/机场是否存在 DNS 泄露或 WebRTC IP 泄露，防止真实身份在上网过程中被暴露。</p>
+</div>
+<div class="tools-nav">
+<a href="tool-ip-check.html">🌐 IP 查询</a>
+<a class="active" href="tool-dns-leak.html">🔒 DNS 泄露检测</a>
+<a href="tool-stream-check.html">▶️ 流媒体解锁检测</a>
+</div>
+<!-- WebRTC Leak Test -->
+<div class="check-card card-loading" id="webrtcCard">
+<div class="check-title">
+<svg fill="none" height="18" viewbox="0 0 24 24" width="18"><path d="M12 2a10 10 0 1 0 0 20A10 10 0 0 0 12 2z" stroke="#2563eb" stroke-width="1.8"></path><path d="M8 12s1.5-2 4-2 4 2 4 2" stroke="#2563eb" stroke-linecap="round" stroke-width="1.8"></path><circle cx="12" cy="9" fill="#2563eb" r="1.2"></circle></svg>
         WebRTC IP 泄露检测
       </div>
-      <div class="check-subtitle">WebRTC 是浏览器的视频/语音通话协议，可绕过代理直接暴露真实 IP，即使您开启了机场也可能泄露。</div>
-      <div id="webrtcVerdict" class="verdict-badge verdict-loading">
-        <span id="webrtcVerdictDot">⏳</span>
-        <span id="webrtcVerdictText">检测中…</span>
-      </div>
-      <div class="ip-list" id="webrtcIPs">
-        <div class="ip-entry"><div class="skeleton" style="width:60%;"></div></div>
-        <div class="ip-entry"><div class="skeleton" style="width:50%;"></div></div>
-      </div>
-    </div>
-
-    <!-- Proxy IP vs DNS IP comparison -->
-    <div class="check-card card-loading" id="dnsCard">
-      <div class="check-title">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" stroke="#2563eb" stroke-width="1.8"/></svg>
+<div class="check-subtitle">WebRTC 是浏览器的视频/语音通话协议，可绕过代理直接暴露真实 IP，即使您开启了机场也可能泄露。</div>
+<div class="verdict-badge verdict-loading" id="webrtcVerdict">
+<span id="webrtcVerdictDot">⏳</span>
+<span id="webrtcVerdictText">检测中…</span>
+</div>
+<div class="ip-list" id="webrtcIPs">
+<div class="ip-entry"><div class="skeleton" style="width:60%;"></div></div>
+<div class="ip-entry"><div class="skeleton" style="width:50%;"></div></div>
+</div>
+</div>
+<!-- Proxy IP vs DNS IP comparison -->
+<div class="check-card card-loading" id="dnsCard">
+<div class="check-title">
+<svg fill="none" height="18" viewbox="0 0 24 24" width="18"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" stroke="#2563eb" stroke-width="1.8"></path></svg>
         DNS 服务器检测
       </div>
-      <div class="check-subtitle">通过查询您的出口 IP 与其关联的网络信息，判断 DNS 解析是否经过代理服务器处理。</div>
-      <div id="dnsVerdict" class="verdict-badge verdict-loading">
-        <span>⏳</span>
-        <span id="dnsVerdictText">检测中…</span>
-      </div>
-      <div id="dnsResults">
-        <div class="result-row">
-          <span class="result-key">代理出口 IP</span>
-          <span class="result-val" id="dnsProxyIP"><div class="skeleton" style="width:140px;height:14px;"></div></span>
-        </div>
-        <div class="result-row">
-          <span class="result-key">IP 归属国家</span>
-          <span class="result-val" id="dnsCountry"><div class="skeleton" style="width:100px;height:14px;"></div></span>
-        </div>
-        <div class="result-row">
-          <span class="result-key">出口运营商</span>
-          <span class="result-val" id="dnsISP"><div class="skeleton" style="width:180px;height:14px;"></div></span>
-        </div>
-        <div class="result-row">
-          <span class="result-key">DNS 风险评估</span>
-          <span class="result-val" id="dnsRisk"><div class="skeleton" style="width:120px;height:14px;"></div></span>
-        </div>
-      </div>
-      <button class="scan-btn" onclick="runAllChecks()" id="rerunBtn" style="margin-top:16px;">
-        <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M13.65 2.35A8 8 0 1 0 15 8h-2a6 6 0 1 1-1.05-3.35L9 7h5V2l-0.35 0.35z" fill="currentColor"/></svg>
+<div class="check-subtitle">通过查询您的出口 IP 与其关联的网络信息，判断 DNS 解析是否经过代理服务器处理。</div>
+<div class="verdict-badge verdict-loading" id="dnsVerdict">
+<span>⏳</span>
+<span id="dnsVerdictText">检测中…</span>
+</div>
+<div id="dnsResults">
+<div class="result-row">
+<span class="result-key">代理出口 IP</span>
+<span class="result-val" id="dnsProxyIP"><div class="skeleton" style="width:140px;height:14px;"></div></span>
+</div>
+<div class="result-row">
+<span class="result-key">IP 归属国家</span>
+<span class="result-val" id="dnsCountry"><div class="skeleton" style="width:100px;height:14px;"></div></span>
+</div>
+<div class="result-row">
+<span class="result-key">出口运营商</span>
+<span class="result-val" id="dnsISP"><div class="skeleton" style="width:180px;height:14px;"></div></span>
+</div>
+<div class="result-row">
+<span class="result-key">DNS 风险评估</span>
+<span class="result-val" id="dnsRisk"><div class="skeleton" style="width:120px;height:14px;"></div></span>
+</div>
+</div>
+<button class="scan-btn" id="rerunBtn" onclick="runAllChecks()" style="margin-top:16px;">
+<svg fill="none" height="14" viewbox="0 0 16 16" width="14"><path d="M13.65 2.35A8 8 0 1 0 15 8h-2a6 6 0 1 1-1.05-3.35L9 7h5V2l-0.35 0.35z" fill="currentColor"></path></svg>
         重新检测
       </button>
-    </div>
-
-    <!-- How to fix -->
-    <div class="explainer">
-      <div class="explainer-title">🛡️ 如何防止 DNS 泄露和 WebRTC 泄露</div>
-      <div class="explainer-item">
-        <span style="flex-shrink:0;font-size:16px;">1️⃣</span>
-        <span><strong>在 Clash 中开启 fake-ip 或 redir-host 模式</strong>：这可以将所有 DNS 请求都走代理，避免 DNS 泄露到本地运营商。</span>
-      </div>
-      <div class="explainer-item">
-        <span style="flex-shrink:0;font-size:16px;">2️⃣</span>
-        <span><strong>使用 TUN 模式（系统代理）</strong>：Clash Verge Rev、Mihomo Party 的 TUN 模式可接管所有流量，包括不支持代理的应用程序，彻底防止泄露。</span>
-      </div>
-      <div class="explainer-item">
-        <span style="flex-shrink:0;font-size:16px;">3️⃣</span>
-        <span><strong>Chrome/Edge 关闭 WebRTC</strong>：安装 "WebRTC Leak Prevent" 扩展，或访问 <code>chrome://flags/#disable-webrtc-hide-local-ips-with-mdns</code> 修改设置。</span>
-      </div>
-      <div class="explainer-item">
-        <span style="flex-shrink:0;font-size:16px;">4️⃣</span>
-        <span><strong>Firefox 禁用 WebRTC</strong>：地址栏输入 <code>about:config</code>，搜索 <code>media.peerconnection.enabled</code>，设为 <code>false</code>。</span>
-      </div>
-    </div>
-
-    <!-- What is DNS leak -->
-    <div class="explainer">
-      <div class="explainer-title">❓ 什么是 DNS 泄露，为什么危险？</div>
-      <div class="explainer-item">
-        <span style="flex-shrink:0;font-size:16px;">🔍</span>
-        <span><strong>DNS 请求未经代理</strong>：当您访问 google.com 时，如果 DNS 查询走了国内运营商的服务器，运营商就知道您在访问 google.com，即使实际数据通过代理传输。</span>
-      </div>
-      <div class="explainer-item">
-        <span style="flex-shrink:0;font-size:16px;">⚠️</span>
-        <span><strong>WebRTC 可绕过 SOCKS5/HTTP 代理</strong>：浏览器的 WebRTC 功能会直接使用本地网络接口获取 IP，即使已连接代理，真实 IP 也可能被网站检测到。</span>
-      </div>
-      <div class="explainer-item">
-        <span style="flex-shrink:0;font-size:16px;">✅</span>
-        <span><strong>正常情况</strong>：WebRTC 检测只看到您代理出口的 IP；DNS 请求通过代理的 DNS 服务器解析，不经过本地 ISP。</span>
-      </div>
-    </div>
-
-    <!-- Related -->
-    <div style="background:#fff;border:1px solid var(--border);border-radius:12px;padding:20px 24px;">
-      <div style="font-size:14px;font-weight:800;color:var(--text-primary);margin-bottom:14px;">🔧 更多工具</div>
-      <div style="display:flex;flex-wrap:wrap;gap:12px;">
-        <a href="tool-ip-check.html" style="display:flex;align-items:center;gap:8px;padding:10px 16px;border:1px solid var(--border);border-radius:8px;text-decoration:none;color:var(--text-secondary);font-size:13px;font-weight:600;transition:all .15s;" onmouseover="this.style.borderColor='#2563eb';this.style.color='#2563eb'" onmouseout="this.style.borderColor='';this.style.color=''">
+</div>
+<!-- How to fix -->
+<div class="explainer">
+<div class="explainer-title">🛡️ 如何防止 DNS 泄露和 WebRTC 泄露</div>
+<div class="explainer-item">
+<span style="flex-shrink:0;font-size:16px;">1️⃣</span>
+<span><strong>在 Clash 中开启 fake-ip 或 redir-host 模式</strong>：这可以将所有 DNS 请求都走代理，避免 DNS 泄露到本地运营商。</span>
+</div>
+<div class="explainer-item">
+<span style="flex-shrink:0;font-size:16px;">2️⃣</span>
+<span><strong>使用 TUN 模式（系统代理）</strong>：Clash Verge Rev、Mihomo Party 的 TUN 模式可接管所有流量，包括不支持代理的应用程序，彻底防止泄露。</span>
+</div>
+<div class="explainer-item">
+<span style="flex-shrink:0;font-size:16px;">3️⃣</span>
+<span><strong>Chrome/Edge 关闭 WebRTC</strong>：安装 "WebRTC Leak Prevent" 扩展，或访问 <code>chrome://flags/#disable-webrtc-hide-local-ips-with-mdns</code> 修改设置。</span>
+</div>
+<div class="explainer-item">
+<span style="flex-shrink:0;font-size:16px;">4️⃣</span>
+<span><strong>Firefox 禁用 WebRTC</strong>：地址栏输入 <code>about:config</code>，搜索 <code>media.peerconnection.enabled</code>，设为 <code>false</code>。</span>
+</div>
+</div>
+<!-- What is DNS leak -->
+<div class="explainer">
+<div class="explainer-title">❓ 什么是 DNS 泄露，为什么危险？</div>
+<div class="explainer-item">
+<span style="flex-shrink:0;font-size:16px;">🔍</span>
+<span><strong>DNS 请求未经代理</strong>：当您访问 google.com 时，如果 DNS 查询走了国内运营商的服务器，运营商就知道您在访问 google.com，即使实际数据通过代理传输。</span>
+</div>
+<div class="explainer-item">
+<span style="flex-shrink:0;font-size:16px;">⚠️</span>
+<span><strong>WebRTC 可绕过 SOCKS5/HTTP 代理</strong>：浏览器的 WebRTC 功能会直接使用本地网络接口获取 IP，即使已连接代理，真实 IP 也可能被网站检测到。</span>
+</div>
+<div class="explainer-item">
+<span style="flex-shrink:0;font-size:16px;">✅</span>
+<span><strong>正常情况</strong>：WebRTC 检测只看到您代理出口的 IP；DNS 请求通过代理的 DNS 服务器解析，不经过本地 ISP。</span>
+</div>
+</div>
+<!-- Related -->
+<div style="background:#fff;border:1px solid var(--border);border-radius:12px;padding:20px 24px;">
+<div style="font-size:14px;font-weight:800;color:var(--text-primary);margin-bottom:14px;">🔧 更多工具</div>
+<div style="display:flex;flex-wrap:wrap;gap:12px;">
+<a href="tool-ip-check.html" onmouseout="this.style.borderColor='';this.style.color=''" onmouseover="this.style.borderColor='#2563eb';this.style.color='#2563eb'" style="display:flex;align-items:center;gap:8px;padding:10px 16px;border:1px solid var(--border);border-radius:8px;text-decoration:none;color:var(--text-secondary);font-size:13px;font-weight:600;transition:all .15s;">
           🌐 IP 地址查询
         </a>
-        <a href="tool-stream-check.html" style="display:flex;align-items:center;gap:8px;padding:10px 16px;border:1px solid var(--border);border-radius:8px;text-decoration:none;color:var(--text-secondary);font-size:13px;font-weight:600;transition:all .15s;" onmouseover="this.style.borderColor='#2563eb';this.style.color='#2563eb'" onmouseout="this.style.borderColor='';this.style.color=''">
+<a href="tool-stream-check.html" onmouseout="this.style.borderColor='';this.style.color=''" onmouseover="this.style.borderColor='#2563eb';this.style.color='#2563eb'" style="display:flex;align-items:center;gap:8px;padding:10px 16px;border:1px solid var(--border);border-radius:8px;text-decoration:none;color:var(--text-secondary);font-size:13px;font-weight:600;transition:all .15s;">
           ▶️ 流媒体解锁检测
           <span style="font-size:11px;background:#fef3c7;color:#b45309;padding:1px 7px;border-radius:10px;font-weight:700;">热门</span>
-        </a>
-        <a href="compare.html" style="display:flex;align-items:center;gap:8px;padding:10px 16px;border:1px solid var(--border);border-radius:8px;text-decoration:none;color:var(--text-secondary);font-size:13px;font-weight:600;transition:all .15s;" onmouseover="this.style.borderColor='#2563eb';this.style.color='#2563eb'" onmouseout="this.style.borderColor='';this.style.color=''">
+</a>
+<a href="compare.html" onmouseout="this.style.borderColor='';this.style.color=''" onmouseover="this.style.borderColor='#2563eb';this.style.color='#2563eb'" style="display:flex;align-items:center;gap:8px;padding:10px 16px;border:1px solid var(--border);border-radius:8px;text-decoration:none;color:var(--text-secondary);font-size:13px;font-weight:600;transition:all .15s;">
           📊 机场横向对比
         </a>
-      </div>
-    </div>
-  </main>
-
-  <script>
+</div>
+</div>
+</main>
+<script>
     // WebRTC leak detection
     function getWebRTCIPs() {
       return new Promise((resolve) => {
@@ -433,7 +455,7 @@
 
     runAllChecks();
   </script>
-  <script type="application/ld+json">
+<script type="application/ld+json">
   {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
@@ -459,6 +481,5 @@
   ]
 }
   </script>
-
 </body>
 </html>

@@ -1,36 +1,67 @@
 <!DOCTYPE html>
+
 <html>
 <head>
-  <meta charset="UTF-8">
-  <title>H1 标签检查工具 · SpeedRank - SEO 诊断工具</title>
-  <!-- 地理位置优化 -->
-  <meta name="geo.region" content="CN" />
-  <meta name="geo.placename" content="China" />
-  <meta name="language" content="zh-CN" />
-  <link rel="alternate" hreflang="zh-CN" href="https://jichangspeed.com/" />
-  <link rel="alternate" hreflang="zh-Hans" href="https://jichangspeed.com/" />
+<meta content="telephone=no" name="format-detection"/>
+<meta charset="utf-8"/>
+<title>H1 标签检查工具 · SpeedRank - SEO 诊断工具</title>
+<!-- 地理位置优化 -->
+<meta content="CN" name="geo.region"/>
+<meta content="China" name="geo.placename"/>
+<meta content="zh-CN" name="language"/>
+<link href="https://jichangspeed.com/" hreflang="zh-CN" rel="alternate"/>
+<link href="https://jichangspeed.com/" hreflang="zh-Hans" rel="alternate"/>
+<!-- 性能优化 -->
+<link href="//jichangspeed.com" rel="dns-prefetch"/>
+<link href="https://jichangspeed.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<!-- 移动端优化 -->
+<meta content="yes" name="mobile-web-app-capable"/>
+<meta content="yes" name="apple-mobile-web-app-capable"/>
+<meta content="black-translucent" name="apple-mobile-web-app-status-bar-style"/>
+<meta content="SpeedRank" name="apple-mobile-web-app-title"/>
+<meta content="#0f172a" name="theme-color"/>
+<meta content="H1 标签检查工具 - 用于检测页面 H1 标签数量和内容" name="description"/>
+<meta content="H1检查,SEO工具,标签检测" name="keywords"/>
+<link href="https://jichangspeed.com/check_h1.html" rel="canonical"/>
 
-  <!-- 性能优化 -->
-  <link rel="dns-prefetch" href="//jichangspeed.com">
-  <link rel="preconnect" href="https://jichangspeed.com">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-  <!-- 移动端优化 -->
-  <meta name="mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <meta name="apple-mobile-web-app-title" content="SpeedRank">
-  <meta name="theme-color" content="#0f172a">
-
-  <meta name="description" content="H1 标签检查工具 - 用于检测页面 H1 标签数量和内容">
-  <meta name="keywords" content="H1检查,SEO工具,标签检测">
-  <link rel="canonical" href="https://jichangspeed.com/check_h1.html">
-</head>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "为什么要检测 IP 地址？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "检测 IP 地址可以确认你的真实位置是否被隐藏，以及代理节点是否生效。通过 IP 检测可以验证机场节点的真实性。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "什么是 DNS 泄漏？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "DNS 泄漏指使用代理时，DNS 请求仍通过本地 ISP 解析，导致访问记录被监控。建议使用支持 DNS 防泄漏的客户端，或手动指定国外 DNS。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "如何测试流媒体解锁？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "使用流媒体解锁检测工具，测试 Netflix、Disney+、ChatGPT 等服务是否可用。部分机场提供专门的流媒体解锁节点。"
+      }
+    }
+  ]
+}
+  </script></head>
 <body>
-  <h1>正在检查 jichangspeed.com 首页的 H1 标签...</h1>
-  <div id="result"></div>
-  <script>
+<h1>正在检查 jichangspeed.com 首页的 H1 标签...</h1>
+<div id="result"></div>
+<script>
     fetch('http://localhost:8000/index.html')
       .then(r => r.text())
       .then(html => {
