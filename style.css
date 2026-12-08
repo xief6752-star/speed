@@ -1426,3 +1426,10 @@ body::after {
     flex-wrap: wrap;
   }
 }
+
+/* Utility links beside airport search */
+.filter-shortcuts { display:flex; align-items:center; gap:8px; flex-shrink:0; }
+.filter-shortcuts a { display:inline-flex; align-items:center; justify-content:center; padding:8px 12px; border:1px solid var(--border); border-radius:8px; color:var(--text-secondary); background:var(--bg-white); font-size:13px; font-weight:600; white-space:nowrap; text-decoration:none; }
+.filter-shortcuts a:hover { color:var(--accent-blue); border-color:var(--accent-blue); background:#eff6ff; }
+@media (min-width:769px) { .filter-inner { flex-wrap:wrap; } }
+@media (max-width:768px) { .filter-shortcuts { flex-wrap:wrap; } }
