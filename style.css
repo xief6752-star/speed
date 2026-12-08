@@ -177,7 +177,7 @@ body::after {
   height: 66px;
   display: flex;
   align-items: center;
-  gap: 24px;
+  gap: 18px;
 }
 .logo { display: flex; align-items: center; gap: 12px; flex-shrink: 0; }
 .logo-icon { width: 36px; height: 36px; flex-shrink: 0; }
@@ -221,7 +221,9 @@ body::after {
 /* ---- Main Nav ---- */
 .main-nav {
   display: flex;
-  gap: 8px;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 4px;
   background: var(--bg-section);
   border: 1px solid var(--border);
   padding: 6px;
@@ -236,7 +238,11 @@ body::after {
   display: flex;
   align-items: center;
   gap: 8px;
-  padding: 8px 22px;
+  padding: 8px 12px;
+  flex: 0 0 auto;
+  white-space: nowrap;
+  line-height: 1.4;
+  text-decoration: none;
   border: 1px solid transparent;
   background: transparent;
   color: var(--text-secondary);
@@ -248,6 +254,7 @@ body::after {
   font-family: inherit;
 }
 .nav-tab svg {
+  flex-shrink: 0;
   width: 18px;
   height: 18px;
   opacity: 0.7;
