@@ -1,0 +1,8 @@
+name = "speed"
+compatibility_date = "2026-12-08"
+pages_build_output_dir = "."
+
+[[d1_databases]]
+binding = "DB"
+database_name = "speedrank-feedback"
+database_id = "496ae952-af40-4ecd-b432-99e98759b1da"

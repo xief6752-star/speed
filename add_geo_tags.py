@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 为所有 HTML 页面批量添加 GEO 地理位置标记
-优化搜索引擎对中文用户的定位
+仅添加语言/地理元数据；不属于生成式搜索优化，不生成 hreflang
 """
 import os
 import glob
@@ -22,8 +22,6 @@ def add_geo_tags(filepath):
   <meta name="geo.region" content="CN" />
   <meta name="geo.placename" content="China" />
   <meta name="language" content="zh-CN" />
-  <link rel="alternate" hreflang="zh-CN" href="https://jichangspeed.com/" />
-  <link rel="alternate" hreflang="zh-Hans" href="https://jichangspeed.com/" />
 '''
 
     # 在 robots 标记后插入

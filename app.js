@@ -1102,7 +1102,7 @@ async function startSpeedTest() {
     const pct = Math.round((i / total) * 100);
     document.getElementById('progressFill').style.width = pct + '%';
     document.getElementById('progressPct').textContent = pct + '%';
-    document.getElementById('progressText').textContent = `正在测速 ${a.name}...`;
+    document.getElementById('progressText').textContent = `正在生成演示 ${a.name}...`;
 
     // Simulate speed test (random jitter around base)
     await sleep(400 + Math.random() * 600);
@@ -1116,7 +1116,7 @@ async function startSpeedTest() {
   // Done
   document.getElementById('progressFill').style.width = '100%';
   document.getElementById('progressPct').textContent = '100%';
-  document.getElementById('progressText').textContent = '测速完成！';
+  document.getElementById('progressText').textContent = '演示数据已生成（非实测）';
   await sleep(800);
   document.getElementById('progressBanner').style.display = 'none';
 
@@ -1126,7 +1126,7 @@ async function startSpeedTest() {
   // Update timestamp
   const now = new Date();
   document.getElementById('updateTime').textContent =
-    `上次测速 ${now.getHours().toString().padStart(2,'0')}:${now.getMinutes().toString().padStart(2,'0')}`;
+    `演示生成于 ${now.getHours().toString().padStart(2,'0')}:${now.getMinutes().toString().padStart(2,'0')}`;
 
   sortAndRender();
 }
@@ -1183,7 +1183,7 @@ function renderCard(airport) {
 
   const speedPct = airport.currentSpeed ? Math.min(100, (airport.currentSpeed / 120) * 100) : 0;
   const speedColor = airport.currentSpeed ? getSpeedColor(airport.currentSpeed) : 'rgba(255,255,255,0.15)';
-  const speedTxt = airport.testing ? '<span class="testing-text">测速中...</span>' : getSpeedText(airport.currentSpeed);
+  const speedTxt = airport.testing ? '<span class="testing-text">演示中...</span>' : getSpeedText(airport.currentSpeed);
 
   el.querySelector('.speed-fill').style.width = speedPct + '%';
   el.querySelector('.speed-fill').style.background = speedColor;
@@ -1228,7 +1228,7 @@ function renderList(list) {
             <div class="speed-fill" style="width:${speedPct}%;background:${speedColor};"></div>
           </div>
           <span class="speed-label" style="color:${airport.currentSpeed ? '#2563eb' : '#94a3b8'};">
-            ${airport.currentSpeed ? airport.currentSpeed.toFixed(1) + ' MB/s' : '待测速'}
+            ${airport.currentSpeed ? airport.currentSpeed.toFixed(1) + ' MB/s' : '待演示'}
           </span>
         </div>
         <div class="card-meta">

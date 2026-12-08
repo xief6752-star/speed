@@ -45,7 +45,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const now = new Date();
   document.getElementById('detailDateStatus').innerHTML = `
     <span>报告日期：${now.getFullYear()}-${String(now.getMonth()+1).padStart(2,'0')}-${String(now.getDate()).padStart(2,'0')}</span>
-    <span style="color:#b45309;">· 最新测速数据已更新</span>
+    <span style="color:#b45309;">· 演示数据 · 非实时检测</span>
   `;
 
   // Hero
