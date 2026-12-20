@@ -22,7 +22,7 @@
 <meta content="#0f172a" name="theme-color"/>
 <meta content="H1 标签检查工具 - 用于检测页面 H1 标签数量和内容" name="description"/>
 <meta content="H1检查,SEO工具,标签检测" name="keywords"/>
-<link href="https://jichangspeed.com/check_h1.html" rel="canonical"/>
+<link href="https://jichangspeed.com/check_h1" rel="canonical"/>
 
   <script type="application/ld+json">
 {
@@ -71,7 +71,7 @@
       "@type": "ListItem",
       "position": 2,
       "name": "工具检测",
-      "item": "https://jichangspeed.com/check_h1.html"
+      "item": "https://jichangspeed.com/check_h1"
     }
   ]
 }
@@ -82,7 +82,7 @@
 <h1>正在检查 jichangspeed.com 首页的 H1 标签...</h1>
 <div id="result"></div>
 <script>
-    fetch('http://localhost:8000/index.html')
+    fetch('http://localhost:8000/index')
       .then(r => r.text())
       .then(html => {
         const parser = new DOMParser();

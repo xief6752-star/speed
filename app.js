@@ -7,9 +7,9 @@ const AIRPORTS = [
     description: '金融级专线传输，三网优化，节点倍率统一1倍，流媒体全解锁',
     tags: ['fast', 'pro', 'stable'],
     tagLabels: ['专线', '专业', '稳定'],
-    baseSpeed: 163,
-    baseLatency: 14,
-    uptime: 99.9,
+    demoBaseSpeed: 163,
+    demoBaseLatency: 14,
+    demoUptime: 99.9,
     price: '¥20/月',
     link: 'https://super.yuntujc.cc/#/register?code=iV8ahCNE',
     discount: '开业优惠码：yt88（截至2026-11-04）',
@@ -38,9 +38,9 @@ const AIRPORTS = [
     description: '1元试用极低试错成本，全站1.0倍率无暗扣，中转线路，流媒体全解锁',
     tags: ['value', 'stable', 'fast'],
     tagLabels: ['一元套餐', '高性价比', '稳定'],
-    baseSpeed: 158,
-    baseLatency: 80,
-    uptime: 99.8,
+    demoBaseSpeed: 158,
+    demoBaseLatency: 80,
+    demoUptime: 99.8,
     price: '¥12/月',
     link: 'https://kunpengjiasu.com/#/register?code=tQvtkYsB',
     discount: '1元尝鲜体验套餐，好用再升级',
@@ -68,9 +68,9 @@ const AIRPORTS = [
     description: '极速稳定，全内网专线接入，无缝流媒体解锁',
     tags: ['fast', 'pro', 'stable'],
     tagLabels: ['极速', '专业', '稳定'],
-    baseSpeed: 156,
-    baseLatency: 28,
-    uptime: 99.9,
+    demoBaseSpeed: 156,
+    demoBaseLatency: 28,
+    demoUptime: 99.9,
     price: '¥20/月',
     link: 'https://huanyuyun.cc/#/register?code=CPBmzXgk', // 原始链接: https://ddd.jichang.best/#/register?code=KlIpTDPe
     discount: '新客优惠码：20OFF',
@@ -101,9 +101,9 @@ const AIRPORTS = [
     description: '全球节点覆盖，超高性价比，晚高峰秒开4K',
     tags: ['fast', 'value', 'stable'],
     tagLabels: ['极速', '性价比', '稳定'],
-    baseSpeed: 149,
-    baseLatency: 26,
-    uptime: 99.8,
+    demoBaseSpeed: 149,
+    demoBaseLatency: 26,
+    demoUptime: 99.8,
     price: '¥18/月',
     link: 'https://huanyuyun.cc/#/register?code=CPBmzXgk',
     discount: '八折优惠码：hy888',
@@ -134,9 +134,9 @@ const AIRPORTS = [
     description: '海外中转线路，VLESS协议，全流媒体解锁，超高性价比',
     tags: ['value', 'stable'],
     tagLabels: ['性价比', '稳定'],
-    baseSpeed: 145,
-    baseLatency: 42,
-    uptime: 99.5,
+    demoBaseSpeed: 145,
+    demoBaseLatency: 42,
+    demoUptime: 99.5,
     price: '¥6/月',
     link: 'https://yong.jiuyyq.com',
     discount: '',
@@ -167,9 +167,9 @@ const AIRPORTS = [
     description: '全内网IEPL三网专线，低延迟直连，晚高峰秒开4K，全流媒体解锁',
     tags: ['fast', 'pro', 'stable'],
     tagLabels: ['极速', '专线', '稳定'],
-    baseSpeed: 142,
-    baseLatency: 18,
-    uptime: 99.9,
+    demoBaseSpeed: 142,
+    demoBaseLatency: 18,
+    demoUptime: 99.9,
     price: '¥25/月',
     link: 'https://ygbk.jsjc456789.com',
     discount: '新用户优惠码：JSY888',
@@ -200,9 +200,9 @@ const AIRPORTS = [
     description: '三网IEPL专线，低倍高速直连，全流媒体解锁',
     tags: ['fast', 'pro', 'stable'],
     tagLabels: ['极速', '专线', '稳定'],
-    baseSpeed: 115,
-    baseLatency: 35,
-    uptime: 99.9,
+    demoBaseSpeed: 115,
+    demoBaseLatency: 35,
+    demoUptime: 99.9,
     price: '¥15/月',
     link: 'https://shanhai.cfd/#/register?code=3LM4SBu1',
     plans: [
@@ -233,9 +233,9 @@ const AIRPORTS = [
     description: '意大利团队运营，国际BGP中转',
     tags: ['fast', 'pro'],
     tagLabels: ['极速', '专业'],
-    baseSpeed: 105,
-    baseLatency: 38,
-    uptime: 99.8,
+    demoBaseSpeed: 105,
+    demoBaseLatency: 38,
+    demoUptime: 99.8,
     price: '¥88/月',
     nodeCount: 120,
     protocols: ['Vmess', 'VLESS', 'Trojan'],
@@ -258,9 +258,9 @@ const AIRPORTS = [
     description: '海外中转线路，VLESS协议，支持ChatGPT/Gemini，晚高峰YouTube 4K流畅',
     tags: ['value', 'stable', 'fast'],
     tagLabels: ['性价比', '稳定', '极速'],
-    baseSpeed: 148,
-    baseLatency: 22,
-    uptime: 99.8,
+    demoBaseSpeed: 148,
+    demoBaseLatency: 22,
+    demoUptime: 99.8,
     price: '¥4/月',
     link: 'https://888by.baoyundl.com/#/register?code=089ta958',
     discount: '',
@@ -292,9 +292,9 @@ const AIRPORTS = [
     description: 'IEPL/IPLC专线接入，低延迟保障',
     tags: ['stable', 'fast'],
     tagLabels: ['稳定', '极速'],
-    baseSpeed: 92,
-    baseLatency: 45,
-    uptime: 99.6,
+    demoBaseSpeed: 92,
+    demoBaseLatency: 45,
+    demoUptime: 99.6,
     price: '¥66/月',
     nodeCount: 86,
     protocols: ['Trojan', 'Shadowsocks', 'VLESS'],
@@ -316,9 +316,9 @@ const AIRPORTS = [
     description: '全球30+地区节点，流媒体解锁',
     tags: ['value', 'stable'],
     tagLabels: ['高性价比', '稳定'],
-    baseSpeed: 78,
-    baseLatency: 62,
-    uptime: 99.2,
+    demoBaseSpeed: 78,
+    demoBaseLatency: 62,
+    demoUptime: 99.2,
     price: '¥39/月',
     nodeCount: 200,
     protocols: ['Shadowsocks', 'V2Ray', 'Trojan'],
@@ -343,9 +343,9 @@ const AIRPORTS = [
     description: '高端商业专线，企业级SLA保障',
     tags: ['pro', 'fast'],
     tagLabels: ['专业', '极速'],
-    baseSpeed: 88,
-    baseLatency: 32,
-    uptime: 99.9,
+    demoBaseSpeed: 88,
+    demoBaseLatency: 32,
+    demoUptime: 99.9,
     price: '¥158/月',
     nodeCount: 60,
     protocols: ['VLESS', 'Reality', 'Trojan'],
@@ -366,9 +366,9 @@ const AIRPORTS = [
     description: '新手友好，简洁订阅，多平台客户端',
     tags: ['newbie', 'value'],
     tagLabels: ['新手友好', '高性价比'],
-    baseSpeed: 55,
-    baseLatency: 88,
-    uptime: 98.5,
+    demoBaseSpeed: 55,
+    demoBaseLatency: 88,
+    demoUptime: 98.5,
     price: '¥19/月',
     nodeCount: 50,
     protocols: ['Shadowsocks', 'V2Ray'],
@@ -389,9 +389,9 @@ const AIRPORTS = [
     description: 'CN2 GIA回程，高峰期稳定性优秀',
     tags: ['stable', 'fast'],
     tagLabels: ['稳定', '极速'],
-    baseSpeed: 71,
-    baseLatency: 54,
-    uptime: 99.4,
+    demoBaseSpeed: 71,
+    demoBaseLatency: 54,
+    demoUptime: 99.4,
     price: '¥49/月',
     nodeCount: 75,
     protocols: ['Vmess', 'Trojan', 'Shadowsocks'],
@@ -413,9 +413,9 @@ const AIRPORTS = [
     description: '直连日本线路，解锁Netflix/Disney+',
     tags: ['fast', 'stable'],
     tagLabels: ['极速', '稳定'],
-    baseSpeed: 64,
-    baseLatency: 42,
-    uptime: 99.1,
+    demoBaseSpeed: 64,
+    demoBaseLatency: 42,
+    demoUptime: 99.1,
     price: '¥58/月',
     nodeCount: 65,
     protocols: ['Trojan', 'VLESS', 'Vmess'],
@@ -436,9 +436,9 @@ const AIRPORTS = [
     description: '隐私优先，零日志政策，匿名支付',
     tags: ['stable'],
     tagLabels: ['稳定'],
-    baseSpeed: 42,
-    baseLatency: 110,
-    uptime: 97.8,
+    demoBaseSpeed: 42,
+    demoBaseLatency: 110,
+    demoUptime: 97.8,
     price: '¥35/月',
     nodeCount: 40,
     protocols: ['Shadowsocks', 'V2Ray'],
@@ -460,9 +460,9 @@ const AIRPORTS = [
     description: '专线机场，限时优惠，142 MB/s高速，¥20/月起',
     tags: ['fast', 'stable'],
     tagLabels: ['专线机场', '限时优惠'],
-    baseSpeed: 128,
-    baseLatency: 20,
-    uptime: 99.8,
+    demoBaseSpeed: 128,
+    demoBaseLatency: 20,
+    demoUptime: 99.8,
     price: '¥20/月',
     reviewUrl: 'airport14-jichang-pingce.html',
     nodeCount: 150,
@@ -484,9 +484,9 @@ const AIRPORTS = [
     description: '老牌机场，已运营3年，138 MB/s，¥22/月起',
     tags: ['fast', 'stable'],
     tagLabels: ['老牌机场', '已运营3年'],
-    baseSpeed: 128,
-    baseLatency: 22,
-    uptime: 99.7,
+    demoBaseSpeed: 128,
+    demoBaseLatency: 22,
+    demoUptime: 99.7,
     price: '¥22/月',
     reviewUrl: 'airport15-jichang-pingce.html',
     nodeCount: 160,
@@ -508,9 +508,9 @@ const AIRPORTS = [
     description: '高性价比，入门首选，125 MB/s，¥18/月起',
     tags: ['value', 'affordable'],
     tagLabels: ['高性价比', '入门首选'],
-    baseSpeed: 125,
-    baseLatency: 28,
-    uptime: 99.6,
+    demoBaseSpeed: 125,
+    demoBaseLatency: 28,
+    demoUptime: 99.6,
     price: '¥18/月',
     reviewUrl: 'airport16-jichang-pingce.html',
     nodeCount: 120,
@@ -532,9 +532,9 @@ const AIRPORTS = [
     description: '轻量机场，学生首选，¥15/月超低价起',
     tags: ['value', 'affordable'],
     tagLabels: ['轻量机场', '学生首选'],
-    baseSpeed: 118,
-    baseLatency: 32,
-    uptime: 99.5,
+    demoBaseSpeed: 118,
+    demoBaseLatency: 32,
+    demoUptime: 99.5,
     price: '¥15/月',
     reviewUrl: 'airport17-jichang-pingce.html',
     nodeCount: 100,
@@ -556,9 +556,9 @@ const AIRPORTS = [
     description: '流媒体专家，Netflix原生解锁，135 MB/s，¥28/月',
     tags: ['fast', 'stable'],
     tagLabels: ['流媒体专家', 'Netflix原生'],
-    baseSpeed: 128,
-    baseLatency: 24,
-    uptime: 99.8,
+    demoBaseSpeed: 128,
+    demoBaseLatency: 24,
+    demoUptime: 99.8,
     price: '¥28/月',
     reviewUrl: 'airport18-jichang-pingce.html',
     nodeCount: 170,
@@ -580,9 +580,9 @@ const AIRPORTS = [
     description: '大厂技术团队，企业级稳定，145 MB/s，¥35/月',
     tags: ['fast', 'stable', 'pro'],
     tagLabels: ['企业级稳定', '大厂技术'],
-    baseSpeed: 130,
-    baseLatency: 18,
-    uptime: 99.9,
+    demoBaseSpeed: 130,
+    demoBaseLatency: 18,
+    demoUptime: 99.9,
     price: '¥35/月',
     reviewUrl: 'airport19-jichang-pingce.html',
     nodeCount: 200,
@@ -604,9 +604,9 @@ const AIRPORTS = [
     description: '高性价比中档之选，122 MB/s，¥20/月起',
     tags: ['value', 'affordable'],
     tagLabels: ['高性价比', '中档之选'],
-    baseSpeed: 122,
-    baseLatency: 30,
-    uptime: 99.5,
+    demoBaseSpeed: 122,
+    demoBaseLatency: 30,
+    demoUptime: 99.5,
     price: '¥20/月',
     reviewUrl: 'airport20-jichang-pingce.html',
     nodeCount: 130,
@@ -629,9 +629,9 @@ const AIRPORTS = [
     description: '海外中转VLESS协议，套餐灵活多样，128G仅¥14/月起，入门高性价比',
     tags: ['value', 'newbie'],
     tagLabels: ['性价比', '入门友好'],
-    baseSpeed: 130,
-    baseLatency: 26,
-    uptime: 99.6,
+    demoBaseSpeed: 130,
+    demoBaseLatency: 26,
+    demoUptime: 99.6,
     price: '¥14/月',
     link: 'https://m2.mouhiojl.com:8888/#/register?code=6u2dHtD4',
     plans: [
@@ -659,9 +659,9 @@ const AIRPORTS = [
     description: '优质中转线路，独家不限时套餐设计，100G仅¥15/月起，灵活按需付费',
     tags: ['value', 'stable'],
     tagLabels: ['不限时套餐', '稳定'],
-    baseSpeed: 130,
-    baseLatency: 24,
-    uptime: 99.6,
+    demoBaseSpeed: 130,
+    demoBaseLatency: 24,
+    demoUptime: 99.6,
     price: '¥15/月',
     link: 'https://sldm1.ssyylf.com/#/register?code=4WTXbMwy',
     plans: [
@@ -689,9 +689,9 @@ const AIRPORTS = [
     description: '小流量超低价专家，50G仅¥6/月，市面最便宜机场之一，入门首选',
     tags: ['value', 'budget'],
     tagLabels: ['超低价', '小流量专家'],
-    baseSpeed: 130,
-    baseLatency: 30,
-    uptime: 99.4,
+    demoBaseSpeed: 130,
+    demoBaseLatency: 30,
+    demoUptime: 99.4,
     price: '¥6/月',
     link: 'https://jybdw1.wanhlj.com:8888/#/register?code=0xeLRRWB',
     plans: [
@@ -718,9 +718,9 @@ const AIRPORTS = [
     description: '套餐覆盖50G至8200G超大流量，性价比极高，轻中重度用户皆宜',
     tags: ['value', 'stable'],
     tagLabels: ['套餐丰富', '性价比'],
-    baseSpeed: 130,
-    baseLatency: 28,
-    uptime: 99.5,
+    demoBaseSpeed: 130,
+    demoBaseLatency: 28,
+    demoUptime: 99.5,
     price: '¥7/月',
     link: 'https://ly888.liydl.com:8888/#/register?code=ihbhLNee',
     plans: [
@@ -747,9 +747,9 @@ const AIRPORTS = [
     description: '小流量灵活套餐，按需计费，50G仅¥7/月，轻度用户高性价比之选',
     tags: ['value', 'budget'],
     tagLabels: ['灵活计费', '性价比'],
-    baseSpeed: 130,
-    baseLatency: 29,
-    uptime: 99.5,
+    demoBaseSpeed: 130,
+    demoBaseLatency: 29,
+    demoUptime: 99.5,
     price: '¥7/月',
     link: 'https://cl888.cailudl.com:9999/#/register?code=d4UTPba8',
     plans: [
@@ -776,9 +776,9 @@ const AIRPORTS = [
     description: '流媒体全解锁首选，Netflix原生，130 MB/s，¥25/月',
     tags: ['fast', 'stable'],
     tagLabels: ['流媒体全解锁', 'Netflix原生'],
-    baseSpeed: 130,
-    baseLatency: 26,
-    uptime: 99.6,
+    demoBaseSpeed: 130,
+    demoBaseLatency: 26,
+    demoUptime: 99.6,
     price: '¥25/月',
     reviewUrl: 'airport21-jichang-pingce.html',
     nodeCount: 145,
@@ -800,9 +800,9 @@ const AIRPORTS = [
     description: '速度全榜最快，152 MB/s，16ms超低延迟，¥42/月',
     tags: ['fast', 'pro'],
     tagLabels: ['速度全榜最快', '旗舰级'],
-    baseSpeed: 130,
-    baseLatency: 16,
-    uptime: 99.9,
+    demoBaseSpeed: 130,
+    demoBaseLatency: 16,
+    demoUptime: 99.9,
     price: '¥42/月',
     reviewUrl: 'airport22-jichang-pingce.html',
     nodeCount: 220,
@@ -824,9 +824,9 @@ const AIRPORTS = [
     description: '均衡全能型机场，各项指标无短板，128 MB/s，¥23/月',
     tags: ['stable', 'value'],
     tagLabels: ['均衡全能', '综合推荐'],
-    baseSpeed: 128,
-    baseLatency: 28,
-    uptime: 99.7,
+    demoBaseSpeed: 128,
+    demoBaseLatency: 28,
+    demoUptime: 99.7,
     price: '¥23/月',
     reviewUrl: 'airport23-jichang-pingce.html',
     nodeCount: 155,
@@ -848,9 +848,9 @@ const AIRPORTS = [
     description: '稳定IEPL专线，高性价比之选，133 MB/s，¥24/月',
     tags: ['value', 'stable'],
     tagLabels: ['高性价比', '稳定专线'],
-    baseSpeed: 130,
-    baseLatency: 25,
-    uptime: 99.6,
+    demoBaseSpeed: 130,
+    demoBaseLatency: 25,
+    demoUptime: 99.6,
     price: '¥24/月',
     reviewUrl: 'airport24-jichang-pingce.html',
     nodeCount: 155,
@@ -872,9 +872,9 @@ const AIRPORTS = [
     description: 'IPLC高速专线，性能均衡全能选手，140 MB/s，¥30/月',
     tags: ['fast', 'stable'],
     tagLabels: ['高速专线', '均衡全能'],
-    baseSpeed: 128,
-    baseLatency: 21,
-    uptime: 99.7,
+    demoBaseSpeed: 128,
+    demoBaseLatency: 21,
+    demoUptime: 99.7,
     price: '¥30/月',
     reviewUrl: 'airport25-jichang-pingce.html',
     nodeCount: 175,
@@ -896,9 +896,9 @@ const AIRPORTS = [
     description: '极致低价入门，¥16/月轻度用户首选，116 MB/s',
     tags: ['budget', 'value'],
     tagLabels: ['超低价', '入门首选'],
-    baseSpeed: 116,
-    baseLatency: 33,
-    uptime: 99.4,
+    demoBaseSpeed: 116,
+    demoBaseLatency: 33,
+    demoUptime: 99.4,
     price: '¥16/月',
     reviewUrl: 'airport26-jichang-pingce.html',
     nodeCount: 110,
@@ -920,9 +920,9 @@ const AIRPORTS = [
     description: 'IEPL中速专线，均衡日常首选，127 MB/s，¥22/月',
     tags: ['stable', 'value'],
     tagLabels: ['均衡专线', '日常推荐'],
-    baseSpeed: 127,
-    baseLatency: 27,
-    uptime: 99.5,
+    demoBaseSpeed: 127,
+    demoBaseLatency: 27,
+    demoUptime: 99.5,
     price: '¥22/月',
     reviewUrl: 'airport27-jichang-pingce.html',
     nodeCount: 140,
@@ -944,9 +944,9 @@ const AIRPORTS = [
     description: '顶级IPLC全专线，148 MB/s极速，19ms超低延迟，¥38/月',
     tags: ['fast', 'premium'],
     tagLabels: ['顶级专线', '极速旗舰'],
-    baseSpeed: 130,
-    baseLatency: 19,
-    uptime: 99.8,
+    demoBaseSpeed: 130,
+    demoBaseLatency: 19,
+    demoUptime: 99.8,
     price: '¥38/月',
     reviewUrl: 'airport28-jichang-pingce.html',
     nodeCount: 190,
@@ -968,9 +968,9 @@ const AIRPORTS = [
     description: 'BGP优化线路，¥20/月性价比均衡，124 MB/s',
     tags: ['value', 'budget'],
     tagLabels: ['高性价比', 'BGP优化'],
-    baseSpeed: 124,
-    baseLatency: 29,
-    uptime: 99.5,
+    demoBaseSpeed: 124,
+    demoBaseLatency: 29,
+    demoUptime: 99.5,
     price: '¥20/月',
     reviewUrl: 'airport29-jichang-pingce.html',
     nodeCount: 125,
@@ -992,9 +992,9 @@ const AIRPORTS = [
     description: 'IPLC中速专线，高稳定性均衡旗舰，136 MB/s，¥26/月',
     tags: ['stable', 'fast'],
     tagLabels: ['高稳定', '均衡旗舰'],
-    baseSpeed: 128,
-    baseLatency: 23,
-    uptime: 99.7,
+    demoBaseSpeed: 128,
+    demoBaseLatency: 23,
+    demoUptime: 99.7,
     price: '¥26/月',
     reviewUrl: 'airport30-jichang-pingce.html',
     nodeCount: 165,
@@ -1107,7 +1107,7 @@ async function startSpeedTest() {
     // Simulate speed test (random jitter around base)
     await sleep(400 + Math.random() * 600);
     const jitter = (Math.random() - 0.5) * 6;
-    a.currentSpeed = Math.max(1, +(a.baseSpeed + jitter).toFixed(1));
+    a.currentSpeed = Math.max(1, +(a.demoBaseSpeed + jitter).toFixed(1));
     a.testing = false;
     renderCard(a);
     updateStats();
@@ -1234,7 +1234,7 @@ function renderList(list) {
         <div class="card-meta">
           <span class="meta-item">
             <svg class="meta-icon" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.3"/><path d="M8 5v3l2 2" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>
-            <span class="meta-value">${airport.baseLatency}ms</span> 延迟
+            <span class="meta-value">${airport.demoBaseLatency}ms</span> 延迟
           </span>
           <span class="meta-item">
             <svg class="meta-icon" viewBox="0 0 16 16" fill="none"><rect x="2" y="6" width="3" height="8" rx="1" fill="currentColor" opacity=".4"/><rect x="6.5" y="4" width="3" height="10" rx="1" fill="currentColor" opacity=".7"/><rect x="11" y="2" width="3" height="12" rx="1" fill="currentColor"/></svg>
@@ -1242,7 +1242,7 @@ function renderList(list) {
           </span>
           <span class="meta-item">
             <svg class="meta-icon" viewBox="0 0 16 16" fill="none"><path d="M8 2a6 6 0 1 0 0 12A6 6 0 0 0 8 2zm0 0v6l3 2" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>
-            <span class="meta-value">${airport.uptime}%</span> 在线率
+            <span class="meta-value">${airport.demoUptime}%</span> 在线率
           </span>
           <span class="meta-item">
             <svg class="meta-icon" viewBox="0 0 16 16" fill="none"><path d="M2 8h12M8 2c-2 2-3 4-3 6s1 4 3 6M8 2c2 2 3 4 3 6s-1 4-3 6" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>
@@ -1252,9 +1252,9 @@ function renderList(list) {
         </div>
       </div>
       <div class="card-right">
-        <div class="latency-badge ${getLatencyClass(airport.baseLatency)}">${airport.baseLatency} ms</div>
+        <div class="latency-badge ${getLatencyClass(airport.demoBaseLatency)}">${airport.demoBaseLatency} ms</div>
         <div class="uptime-wrap">
-          <div class="uptime-dots">${getUptimeDots(airport.uptime)}</div>
+          <div class="uptime-dots">${getUptimeDots(airport.demoUptime)}</div>
         </div>
         <button class="view-btn" onclick="event.stopPropagation();location.href='airport.html?id=${airport.id}'">查看节点</button>
       </div>
@@ -1279,10 +1279,10 @@ function getFilteredSorted() {
   });
 
   list.sort((a, b) => {
-    if (sort === 'speed') return (b.currentSpeed ?? b.baseSpeed) - (a.currentSpeed ?? a.baseSpeed);
-    if (sort === 'latency') return a.baseLatency - b.baseLatency;
+    if (sort === 'speed') return (b.currentSpeed ?? b.demoBaseSpeed) - (a.currentSpeed ?? a.demoBaseSpeed);
+    if (sort === 'latency') return a.demoBaseLatency - b.demoBaseLatency;
     if (sort === 'nodes') return b.nodeCount - a.nodeCount;
-    if (sort === 'uptime') return b.uptime - a.uptime;
+    if (sort === 'uptime') return b.demoUptime - a.demoUptime;
     return 0;
   });
   return list;
@@ -1328,11 +1328,11 @@ function openModal(airportId) {
   const onlineNodes = airport.nodes.filter(n => n.online).length;
   document.getElementById('modalStats').innerHTML = `
     <div class="modal-stat">
-      <span class="modal-stat-value" style="color:#1d4ed8;">${airport.currentSpeed ? airport.currentSpeed.toFixed(1)+' MB/s' : airport.baseSpeed+' MB/s'}</span>
+      <span class="modal-stat-value" style="color:#1d4ed8;">${airport.currentSpeed ? airport.currentSpeed.toFixed(1)+' MB/s' : airport.demoBaseSpeed+' MB/s'}</span>
       <span class="modal-stat-label">下载速度</span>
     </div>
     <div class="modal-stat">
-      <span class="modal-stat-value" style="color:${airport.baseLatency<=60?'#34d399':airport.baseLatency<=120?'#fcd34d':'#f87171'};">${airport.baseLatency} ms</span>
+      <span class="modal-stat-value" style="color:${airport.demoBaseLatency<=60?'#34d399':airport.demoBaseLatency<=120?'#fcd34d':'#f87171'};">${airport.demoBaseLatency} ms</span>
       <span class="modal-stat-label">平均延迟</span>
     </div>
     <div class="modal-stat">
@@ -1340,7 +1340,7 @@ function openModal(airportId) {
       <span class="modal-stat-label">节点在线</span>
     </div>
     <div class="modal-stat">
-      <span class="modal-stat-value" style="color:#10b981;">${airport.uptime}%</span>
+      <span class="modal-stat-value" style="color:#10b981;">${airport.demoUptime}%</span>
       <span class="modal-stat-label">在线率</span>
     </div>
   `;

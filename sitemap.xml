@@ -2,509 +2,509 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://jichangspeed.com/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://jichangspeed.com/compare.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <loc>https://jichangspeed.com/compare</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://jichangspeed.com/faq.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <loc>https://jichangspeed.com/faq</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://jichangspeed.com/status.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <loc>https://jichangspeed.com/status</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jichangspeed.com/yunjing-jichang-pingce.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <loc>https://jichangspeed.com/yunjing-jichang-pingce</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jichangspeed.com/yuntu-jichang-pingce.html</loc>
-    <lastmod>2026-11-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://jichangspeed.com/jisuyun-jichang-pingce.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <loc>https://jichangspeed.com/yuntu-jichang-pingce</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://jichangspeed.com/jichang-shime.html</loc>
-    <lastmod>2026-11-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://jichangspeed.com/zenme-xuanze-jichang.html</loc>
-    <lastmod>2026-11-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://jichangspeed.com/daili-xieyi-jiexi.html</loc>
-    <lastmod>2026-11-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://jichangspeed.com/jichang-changjian-wenti.html</loc>
-    <lastmod>2026-11-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://jichangspeed.com/jichang-tuijian-2026.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <loc>https://jichangspeed.com/jisuyun-jichang-pingce</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://jichangspeed.com/mianfei-vs-fuifei-jichang.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <loc>https://jichangspeed.com/jichang-shime</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://jichangspeed.com/zenme-xuanze-jichang</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://jichangspeed.com/daili-xieyi-jiexi</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://jichangspeed.com/jichang-paolu-fangkeng.html</loc>
-    <lastmod>2026-11-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://jichangspeed.com/tutorial-clash-verge-rev.html</loc>
-    <lastmod>2026-11-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://jichangspeed.com/tutorial-v2rayn.html</loc>
-    <lastmod>2026-11-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://jichangspeed.com/tutorial-clashx.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <loc>https://jichangspeed.com/jichang-changjian-wenti</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://jichangspeed.com/tutorial-shadowrocket.html</loc>
-    <lastmod>2026-11-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://jichangspeed.com/jichang-tuijian-2026</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://jichangspeed.com/tutorial-clash-android.html</loc>
-    <lastmod>2026-11-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://jichangspeed.com/tutorial-v2rayng.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <loc>https://jichangspeed.com/mianfei-vs-fuifei-jichang</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://jichangspeed.com/blog-chatgpt-jichang.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <loc>https://jichangspeed.com/jichang-paolu-fangkeng</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jichangspeed.com/blog-clash-complete.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <loc>https://jichangspeed.com/tutorial-clash-verge-rev</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jichangspeed.com/tutorial.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <loc>https://jichangspeed.com/tutorial-v2rayn</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://jichangspeed.com/tutorial-clashx</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jichangspeed.com/tutorial-shadowrocket</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://jichangspeed.com/tutorial-clash-android</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://jichangspeed.com/tutorial-v2rayng</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jichangspeed.com/blog-chatgpt-jichang</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://jichangspeed.com/blog-clash-complete</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://jichangspeed.com/tutorial</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://jichangspeed.com/huanyuyun-jichang-pingce.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <loc>https://jichangspeed.com/huanyuyun-jichang-pingce</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jichangspeed.com/shunyun-jichang-pingce.html</loc>
-    <lastmod>2026-08-13</lastmod>
+    <loc>https://jichangspeed.com/shunyun-jichang-pingce</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jichangspeed.com/shanhai-jichang-pingce.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <loc>https://jichangspeed.com/shanhai-jichang-pingce</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jichangspeed.com/nexitaly-jichang-pingce.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <loc>https://jichangspeed.com/nexitaly-jichang-pingce</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://jichangspeed.com/cloudflux-jichang-pingce.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <loc>https://jichangspeed.com/cloudflux-jichang-pingce</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://jichangspeed.com/stargate-jichang-pingce.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <loc>https://jichangspeed.com/stargate-jichang-pingce</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://jichangspeed.com/orbital-jichang-pingce.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <loc>https://jichangspeed.com/orbital-jichang-pingce</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://jichangspeed.com/nimbus-jichang-pingce.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <loc>https://jichangspeed.com/nimbus-jichang-pingce</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://jichangspeed.com/vortex-jichang-pingce.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <loc>https://jichangspeed.com/vortex-jichang-pingce</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://jichangspeed.com/helios-jichang-pingce.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <loc>https://jichangspeed.com/helios-jichang-pingce</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://jichangspeed.com/phantom-jichang-pingce.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <loc>https://jichangspeed.com/phantom-jichang-pingce</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://jichangspeed.com/blog-telegram-register.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <loc>https://jichangspeed.com/blog-telegram-register</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jichangspeed.com/blog-google-play-android.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <loc>https://jichangspeed.com/blog-google-play-android</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jichangspeed.com/blog-netflix-jichang.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <loc>https://jichangspeed.com/blog-netflix-jichang</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jichangspeed.com/blog-iepl-vs-iplc.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <loc>https://jichangspeed.com/blog-iepl-vs-iplc</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jichangspeed.com/blog-jichang-scenes.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <loc>https://jichangspeed.com/blog-jichang-scenes</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jichangspeed.com/blog-hongmeng-google-play.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <loc>https://jichangspeed.com/blog-hongmeng-google-play</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jichangspeed.com/blog-jichang-avoid-traps.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <loc>https://jichangspeed.com/blog-jichang-avoid-traps</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jichangspeed.com/toolbox.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <loc>https://jichangspeed.com/toolbox</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
   </url>
   <url>
-    <loc>https://jichangspeed.com/tool-ip-check.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <loc>https://jichangspeed.com/tool-ip-check</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://jichangspeed.com/tool-dns-leak.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <loc>https://jichangspeed.com/tool-dns-leak</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://jichangspeed.com/tool-stream-check.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <loc>https://jichangspeed.com/tool-stream-check</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://jichangspeed.com/tool-calculator.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <loc>https://jichangspeed.com/tool-calculator</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://jichangspeed.com/coupon.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <loc>https://jichangspeed.com/coupon</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://jichangspeed.com/rank-value.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <loc>https://jichangspeed.com/rank-value</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://jichangspeed.com/rank-stable.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <loc>https://jichangspeed.com/rank-stable</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://jichangspeed.com/airport14-jichang-pingce.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <loc>https://jichangspeed.com/airport14-jichang-pingce</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jichangspeed.com/airport15-jichang-pingce.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <loc>https://jichangspeed.com/airport15-jichang-pingce</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jichangspeed.com/airport16-jichang-pingce.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <loc>https://jichangspeed.com/airport16-jichang-pingce</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jichangspeed.com/airport17-jichang-pingce.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <loc>https://jichangspeed.com/airport17-jichang-pingce</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jichangspeed.com/airport18-jichang-pingce.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <loc>https://jichangspeed.com/airport18-jichang-pingce</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jichangspeed.com/airport19-jichang-pingce.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <loc>https://jichangspeed.com/airport19-jichang-pingce</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jichangspeed.com/airport20-jichang-pingce.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <loc>https://jichangspeed.com/airport20-jichang-pingce</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jichangspeed.com/airport21-jichang-pingce.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <loc>https://jichangspeed.com/airport21-jichang-pingce</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jichangspeed.com/airport22-jichang-pingce.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <loc>https://jichangspeed.com/airport22-jichang-pingce</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jichangspeed.com/airport23-jichang-pingce.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <loc>https://jichangspeed.com/airport23-jichang-pingce</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jichangspeed.com/monthly-report-2026-08.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <loc>https://jichangspeed.com/monthly-report-2026-08</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://jichangspeed.com/monthly-report-2026-07.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <loc>https://jichangspeed.com/monthly-report-2026-07</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jichangspeed.com/airport24-jichang-pingce.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <loc>https://jichangspeed.com/airport24-jichang-pingce</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jichangspeed.com/airport25-jichang-pingce.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <loc>https://jichangspeed.com/airport25-jichang-pingce</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jichangspeed.com/airport26-jichang-pingce.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <loc>https://jichangspeed.com/airport26-jichang-pingce</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jichangspeed.com/airport27-jichang-pingce.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <loc>https://jichangspeed.com/airport27-jichang-pingce</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jichangspeed.com/airport28-jichang-pingce.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <loc>https://jichangspeed.com/airport28-jichang-pingce</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jichangspeed.com/airport29-jichang-pingce.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <loc>https://jichangspeed.com/airport29-jichang-pingce</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jichangspeed.com/airport30-jichang-pingce.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <loc>https://jichangspeed.com/airport30-jichang-pingce</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jichangspeed.com/miaomiaoyun-jichang-pingce.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <loc>https://jichangspeed.com/miaomiaoyun-jichang-pingce</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jichangspeed.com/shanshuiyun-jichang-pingce.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <loc>https://jichangspeed.com/shanshuiyun-jichang-pingce</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jichangspeed.com/jinyun-jichang-pingce.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <loc>https://jichangspeed.com/jinyun-jichang-pingce</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jichangspeed.com/liyun-jichang-pingce.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <loc>https://jichangspeed.com/liyun-jichang-pingce</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jichangspeed.com/cailuyun-jichang-pingce.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <loc>https://jichangspeed.com/cailuyun-jichang-pingce</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jichangspeed.com/baoyun-jichang-pingce.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <loc>https://jichangspeed.com/baoyun-jichang-pingce</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jichangspeed.com/jiuyun-jichang-pingce.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <loc>https://jichangspeed.com/jiuyun-jichang-pingce</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jichangspeed.com/kunpeng-jichang-pingce.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <loc>https://jichangspeed.com/kunpeng-jichang-pingce</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://jichangspeed.com/chatgpt-jichang-2026.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <loc>https://jichangspeed.com/chatgpt-jichang-2026</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://jichangspeed.com/wanhifeng-jichang-2026.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <loc>https://jichangspeed.com/wanhifeng-jichang-2026</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://jichangspeed.com/netflix-jichang-2026.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <loc>https://jichangspeed.com/netflix-jichang-2026</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://jichangspeed.com/2027-jichang-tuijian.html</loc>
+    <loc>https://jichangspeed.com/2027-jichang-tuijian</loc>
   </url>
   <url>
-    <loc>https://jichangspeed.com/free-jichang.html</loc>
+    <loc>https://jichangspeed.com/free-jichang</loc>
   </url>
   <url>
-    <loc>https://jichangspeed.com/iphone-jichang.html</loc>
+    <loc>https://jichangspeed.com/iphone-jichang</loc>
   </url>
   <url>
-    <loc>https://jichangspeed.com/nianmo-jichang-youhui.html</loc>
+    <loc>https://jichangspeed.com/nianmo-jichang-youhui</loc>
   </url>
   <url>
-    <loc>https://jichangspeed.com/price-jichang.html</loc>
+    <loc>https://jichangspeed.com/price-jichang</loc>
   </url>
   <url>
-    <loc>https://jichangspeed.com/speed-jichang.html</loc>
+    <loc>https://jichangspeed.com/speed-jichang</loc>
   </url>
   <url>
-    <loc>https://jichangspeed.com/stable-jichang.html</loc>
+    <loc>https://jichangspeed.com/stable-jichang</loc>
   </url>
   <url>
-    <loc>https://jichangspeed.com/streaming-jichang.html</loc>
+    <loc>https://jichangspeed.com/streaming-jichang</loc>
   </url>
   <url>
-    <loc>https://jichangspeed.com/tiktok-jichang.html</loc>
+    <loc>https://jichangspeed.com/tiktok-jichang</loc>
   </url>
   <url>
-    <loc>https://jichangspeed.com/windows-jichang.html</loc>
+    <loc>https://jichangspeed.com/windows-jichang</loc>
   </url>
   <url>
-    <loc>https://jichangspeed.com/feedback.html</loc>
+    <loc>https://jichangspeed.com/feedback</loc>
   </url>
 </urlset>
